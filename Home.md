@@ -1,7 +1,7 @@
 # Welcome to the Space Invaders Wiki!
 
 ## Some screenshots
-To give you an idea of the rendering, see the screenshots below.
+To give you an idea of the graphical rendering of the game, see the screenshots below.
 
 ![Screenshot #1](https://erhste.files.wordpress.com/2017/12/capture_sig_1.png)
 
