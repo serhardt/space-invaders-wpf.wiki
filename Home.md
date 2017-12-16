@@ -1,5 +1,5 @@
 # Welcome to the Space Invaders Wiki!
 
 In this wiki, you will discover step-by-step how to create an old-school famous game well known as Space Invaders. I searched a source code of this game in C# .NET and WPF that I could insert easily in an existing program as an "Easter Egg".
-But, I have not found any example in WPF I could integrate in my program (only in Windows Forms (http://www.c-sharpcorner.com/article/space-invaders-for-C-Sharp-and-net/)).
+But, I have not found any example in WPF I could integrate in my program (only in Windows Forms http://www.c-sharpcorner.com/article/space-invaders-for-C-Sharp-and-net/).
 I decided to make my own "Space Invaders" game as I could make it in my childhood with my [Amstrad CPC 6128 on Wikipedia](https://fr.wikipedia.org/wiki/Amstrad_CPC_6128). 
