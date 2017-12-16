@@ -5,6 +5,13 @@ But, I have not found any example in WPF I could integrate in my program (only i
 I decided to make my own "Space Invaders" game as I could make it in my childhood with my [Amstrad CPC 6128 on Wikipedia](https://fr.wikipedia.org/wiki/Amstrad_CPC_6128).
 
 ## Architecture of the game
-To start, the game will be embedded graphically into an UserControl (WPF). It will be easily integrated into an existing application. In addition, I don't want an integration by DLL. All the classes of the game will be contained into a dedicated folder which it will be enough to add to the existing program. A new control of the game will be available to be integrated into your application. 
+To start, the game will be embedded graphically into an UserControl (WPF). It will be easily integrated into an existing application. In addition, I don't want an integration by DLL. All the classes of the game will be contained into a dedicated folder which it will be enough to add to the existing program. A new control of the game will be available to be integrated into your application.
 
+In the UserControl named GameControl, there is:
+* an object m_game representing the intelligence of the game independent of the graphical layer WPF,
+* a timer m_timerGame clocking the evolution of the game and movements of sprites.
+* a variable recording the keyboard keys pressed by the player.
+
+Each timer tick will represent an unit of elapsed time into the game. All the animated sprites will move proportionally with this unit of time. Then, by each tick, it will be necessary to recalculate the new locations of all the graphical objects and redraw all the scene of the game.
+ 
 ## How to draw a sprite
