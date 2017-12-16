@@ -13,5 +13,7 @@ In the UserControl named GameControl, there is:
 * a variable recording the keyboard keys pressed by the player.
 
 Each timer tick will represent an unit of elapsed time into the game. All the animated sprites will move proportionally with this unit of time. Then, by each tick, it will be necessary to recalculate the new locations of all the graphical objects and redraw all the scene of the game.
- 
+
+The class Game allows to draw the environment of the game (score, hi-score, lives, etc.) and to execute the function Draw() which draws the game contents localized into the class Level.
+
 ## How to draw a sprite
