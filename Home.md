@@ -5,6 +5,9 @@ But, I have not found any example in WPF I could integrate in my program (only i
 I decided to make my own "Space Invaders" game as I could make it in my childhood with my [Amstrad CPC 6128 on Wikipedia](https://fr.wikipedia.org/wiki/Amstrad_CPC_6128).
 
 ## Let's play to the game!
+You are a space ship who must destroy the invading enemy space ships as they descend upon your little 8-bit world.
+Use the [SPACE] bar to fire your gun at them and blow each ship to pieces. Be careful though, because these ships fire back and as you deplete their numbers, the space invaders get faster and faster until the last remaining ship appears to move at near warp speed.
+To ensure you stay alive as long as possible, hide behind the green walls and develop and a run-and-gun mentality.
 
 ## Programmation of the game
 To start, the game will be embedded graphically into an UserControl (WPF). It will be easily integrated into an existing application. In addition, I don't want an integration by DLL. All the classes of the game will be contained into a dedicated folder which it will be enough to add to the existing program. A new control of the game will be available to be integrated into your application.
