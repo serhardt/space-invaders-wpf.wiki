@@ -4,7 +4,9 @@ In this wiki, you will discover step-by-step how to create an old-school famous 
 But, I have not found any example in WPF I could integrate in my program (only in Windows Forms http://www.c-sharpcorner.com/article/space-invaders-for-C-Sharp-and-net/).
 I decided to make my own "Space Invaders" game as I could make it in my childhood with my [Amstrad CPC 6128 on Wikipedia](https://fr.wikipedia.org/wiki/Amstrad_CPC_6128).
 
-## Architecture of the game
+## Let's play to the game!
+
+## Programmation of the game
 To start, the game will be embedded graphically into an UserControl (WPF). It will be easily integrated into an existing application. In addition, I don't want an integration by DLL. All the classes of the game will be contained into a dedicated folder which it will be enough to add to the existing program. A new control of the game will be available to be integrated into your application.
 
 In the UserControl named GameControl, there is:
