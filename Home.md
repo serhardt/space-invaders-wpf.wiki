@@ -18,6 +18,10 @@ The object m_game is an instance of the class Game which will offer the required
 * Draw(): This function will be called at each tick timer to draw the entire scene of the game.
 * Exit(): This function will be called when the player will quit the game.
 
-The class Game allows to draw the environment of the game (score, hi-score, lives, etc.) and to execute the function Draw() which draws the game contents localized into the class Level.
+The class Game allows to draw the environment of the game (score, hi-score, lives, etc.) and to execute the function Draw() which draws the game contents localized into the class Level. The class Game will contain the static graphical objects used to draw the graphical objects of the game like brushes, pens and patterns. The brushes and the pens are WPF objects. The patterns will be used to draw the graphical objects as sprites in "pixel" mode.
+
+As we saw before, the class Game contains an object Level specifically foreseen to manage the cinematic of the game. This class initializes, installs the game and allows the player to play with the rendered game. 
 
 ## How to draw a sprite
+To draw sprites, I didn't want use graphical files but generate them line by line from a comma separated string. In addition, I wanted also define several drawings for a same sprite to animate it more easily. With each sprite, a sequence of animation will be associated. And for example, an invader will be animated according to its associated sequence of animation at each tick of the graphical timer.
+To draw a sprite with a pixel look and feel, the processor will follow a suit of '0' and '1' separating lines by spaces and drawings by commas. Each character '1' will correspond to a colored pixel and each character '0' to a transparent pixel.
