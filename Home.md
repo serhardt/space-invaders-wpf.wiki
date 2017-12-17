@@ -14,6 +14,10 @@ In the UserControl named GameControl, there is:
 
 Each timer tick will represent an unit of elapsed time into the game. All the animated sprites will move proportionally with this unit of time. Then, by each tick, it will be necessary to recalculate the new locations of all the graphical objects and redraw all the scene of the game.
 
+The object m_game is an instance of the class Game which will offer the required functions for UserControl:
+* Draw(): This function will be called at each tick timer to draw the entire scene of the game.
+* Exit(): This function will be called when the player will quit the game.
+
 The class Game allows to draw the environment of the game (score, hi-score, lives, etc.) and to execute the function Draw() which draws the game contents localized into the class Level.
 
 ## How to draw a sprite
