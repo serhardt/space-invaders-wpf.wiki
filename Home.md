@@ -9,6 +9,8 @@ You are a space ship who must destroy the invading enemy space ships as they des
 Use the [SPACE] bar to fire your gun at them and blow each ship to pieces. Be careful though, because these ships fire back and as you deplete their numbers, the space invaders get faster and faster until the last remaining ship appears to move at near warp speed.
 To ensure you stay alive as long as possible, hide behind the green walls and develop and a run-and-gun mentality.
 
+![Screenshot #1](https://erhste.files.wordpress.com/2017/12/capture_sig_1.png)
+
 ## Programmation of the game
 To start, the game will be embedded graphically into an UserControl (WPF). It will be easily integrated into an existing application. In addition, I don't want an integration by DLL. All the classes of the game will be contained into a dedicated folder which it will be enough to add to the existing program. A new control of the game will be available to be integrated into your application.
 
